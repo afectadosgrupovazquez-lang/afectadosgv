@@ -1,0 +1,6 @@
+{
+  "name": "Registro Ex Grupo Vázquez",
+  "description": "Plataforma institucional para el registro centralizado de trabajadores, prestadores de servicios y empresas tercerizadas con facturas pendientes del ex Grupo Vázquez / UENO BANK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
